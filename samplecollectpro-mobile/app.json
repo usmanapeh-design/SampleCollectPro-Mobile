@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "SampleCollectPro",
+    "slug": "samplecollectpro-mobile",
+    "projectId": "40b1d8e6-9dae-4ae2-9d50-0c04c575528d",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.npo.samplecollectpro"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.npo.samplecollectpro",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow SampleCollectPro to access your location."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow SampleCollectPro to access your photos.",
+          "cameraPermission": "Allow SampleCollectPro to access your camera."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "40b1d8e6-9dae-4ae2-9d50-0c04c575528d"
+      }
+    }
+  },
+  "extra": {
+    "eas": {
+      "projectId": "40b1d8e6-9dae-4ae2-9d50-0c04c575528d"
+    }
+  }
+}
